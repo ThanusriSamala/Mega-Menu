@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Dashboard | Intern Task</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== TOP NAVBAR ===== -->
+<header class="topbar">
+  <h2>Frontend Dashboard</h2>
+
+  <div class="profile" onclick="toggleProfile()">
+    <i class="fa-solid fa-user"></i>
+
+    <div class="profile-menu" id="profileMenu">
+      <p>My Profile</p>
+      <p>Logout</p>
+    </div>
+  </div>
+</header>
+
+
+<!-- ===== MAIN LAYOUT ===== -->
+<div class="container">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <ul>
+      <li class="active">🏠 Dashboard</li>
+
+      <li onclick="toggleMenu()">🧩 Skills ▾</li>
+      <ul class="submenu" id="submenu">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+      </ul>
+
+      <li>📁 Projects</li>
+      <li>👤 Profile</li>
+      <li>🚪 Logout</li>
+    </ul>
+  </aside>
+
+  <!-- ===== CONTENT ===== -->
+  <main class="content">
+    <h1>Welcome, Frontend Developer 👋</h1>
+    <p>you can do anything you want here !!!</p>
+
+    <div class="cards">
+      <div class="card">Web Design</div>
+      <div class="card">Frontend Development</div>
+      <div class="card">Responsive UI</div>
+    </div>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
